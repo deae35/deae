@@ -1,6 +1,6 @@
-### Hi there, I'm Emre 🙂
-
 <img src="avatar.png" width="73" alt="deae35, cartoon portrait with a backwards cap and sunglasses">
+
+### Hi there, I'm Emre 🙂
 
 ~ quién soy
 > just someone who builds the apps they want to use

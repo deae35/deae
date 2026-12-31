@@ -1,10 +1,10 @@
 <img src="avatar.png" width="220" alt="deae35, cartoon portrait with a backwards cap and sunglasses">
 
-~ whoami
+~ quién soy
 > just someone who builds the apps they want to use
 
-~ explain deae35
-> dark mode by default, english and turkish always
+~ объясни deae35
+> a curious adventure lover
 
 ~ links
 > for notes that nag you on time -> [avisa-notes.web.app](https://avisa-notes.web.app)

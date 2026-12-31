@@ -4,7 +4,7 @@
 > just someone who builds the apps they want to use
 
 ~ объясни deae35
-> a curious adventures
+> a curious adventurer
 
 ~ links
 > for notes that nag you on time -> [avisa-notes.web.app](https://avisa-notes.web.app)

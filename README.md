@@ -1,3 +1,5 @@
+<img src="avatar.png" width="220" alt="deae35, cartoon portrait with a backwards cap and sunglasses">
+
 ~ whoami
 > just someone who builds the apps they want to use
 
